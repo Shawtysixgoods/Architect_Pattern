@@ -77,6 +77,8 @@ sequenceDiagram
 
 ## 4. Распределение тем на месяц (по 5 докладов)
 
+ТЕМЫ РАСПРЕДЕЛЯЮТ ИНДИВИДУАЛЬНО, ПО СЕМЕЙСТВАМ.
+
 ### 1: Семейство MVC и серверный рендеринг
 1. **MVC** 			`(Model-View-Controller)`
 2. **MVC-C** 		`(Model-View-Controller-Coordinator)`
